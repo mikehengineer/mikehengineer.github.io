@@ -316,23 +316,23 @@ sitemap: false
   <h3>Why this, why now, why you</h3>
   <p class="lead">Right now, the firms experimenting with AI in plan review are almost all large: big municipal departments, national engineering outfits, software vendors selling to both. A two-principal firm running its own review-assist tool, built on its own past reports, tuned to its own jurisdictions, would be ahead of nearly everyone in the field.</p>
   <p>That's not a stretch claim. The technology this proposal uses is the same class of tooling those large players are piloting. What they can't do is move fast. They have procurement cycles, committees, and vendors in the middle. FBE has two engineers who know exactly how a review gets done, a bounded set of codes and towns, and someone who already maintains their infrastructure. That combination is rare, and it's the whole reason a firm this size can have something working while the industry is still writing white papers.</p>
-  <p>The payoff isn't a gadget. It's throughput: more submittals reviewed per week with the same two signatures, a baseline check that never gets tired or rushed, and a written, cited trail behind every flag. Clients notice turnaround. Departments notice consistency. And when other firms eventually catch up, FBE will have years of its own review history already built into how it works.</p>
+  <p>The payoff isn't a gadget. It's a second, tireless pass looking for exactly the kind of thing a single careful read is structurally bad at catching: a door's fire rating that doesn't match the schedule three sheets over, a duct routed through a wall rated for something it doesn't account for. A baseline check that never gets tired or rushed, with a written, cited trail behind every flag it raises. Departments notice consistency. Insurers and clients notice a documented process. And when other firms eventually catch up, FBE will have years of its own review history already built into how it works.</p>
   <p>Everything after this page is deliberately conservative: a $500 discovery day, a small pilot tested against cases you've already closed, and a stop point if it doesn't hold up. The ambition is in where this puts the firm. The plan itself takes no risks it doesn't have to.</p>
 </section>
 
 <section id="problem">
-  <h2>The Bottleneck</h2>
-  <h3>Every submittal starts the same way, from zero</h3>
-  <p class="lead">A set comes in, and the first hour or two goes to the same mechanical work every time: opening the code book, finding the sections that apply, and checking the drawings against them line by line.</p>
-  <p>That work has to happen, but it isn't the part of the job that needs a P.E. behind it. It needs someone who can read a drawing and cross-reference a standard. The judgment calls, the borderline cases, and the client conversations are where the license and the experience actually matter, and right now they're competing for the same hours as the mechanical part.</p>
+  <h2>The Blind Spot</h2>
+  <h3>The same failure mode, in every submittal</h3>
+  <p class="lead">Every submittal has the same structural weak point: something on one sheet only makes sense checked against a completely different sheet, a door's fire rating against the schedule, a duct's path against a wall assembly two pages away. Catching that means holding the whole set in your head at once, and a single linear read is the wrong shape of tool for that, no matter how careful the reviewer.</p>
+  <p>This isn't about needing less expertise. It's that the check has to run the same exhaustive way on sheet one and sheet forty, on the first submittal of the day and the last, and that's a hard thing for one person doing one pass to guarantee, regardless of how good the reviewer is.</p>
   <div class="two-col">
     <div class="stat-card">
-      <span class="num">1st pass</span>
-      <span class="lbl">is code lookup, not judgment</span>
+      <span class="num">Cross-sheet checks</span>
+      <span class="lbl">need two documents held in your head at once</span>
     </div>
     <div class="stat-card">
-      <span class="num">Same set,</span>
-      <span class="lbl">same sections, checked by hand every time</span>
+      <span class="num">One pass,</span>
+      <span class="lbl">by default, no second look unless something else prompts it</span>
     </div>
   </div>
 </section>
@@ -393,7 +393,7 @@ sitemap: false
     </div>
     <div class="tech-item">
       <h5>Eval harness</h5>
-      <p>This is the quality-control machinery, and it's what separates a real tool from a demo. Your 8&ndash;12 past signed reports become a scored test set: every change to the pipeline gets re-run against all of them, and we measure how closely the draft flags match what you actually found. The tool has to earn its accuracy on your own closed cases before it ever touches a live one.</p>
+      <p>This is the quality-control machinery, and it's what separates a real tool from a demo. Your 8&ndash;12 past signed reports become one scored test set. A second set, built by deliberately altering a few closed cases in ways a single careful read could plausibly miss, tests the harder question: does it catch something a first pass didn't, not just reproduce what was already found. It has to earn both scores on your own cases before it ever touches a live one.</p>
     </div>
     <div class="tech-item">
       <h5>Storage &amp; interface</h5>
@@ -408,9 +408,9 @@ sitemap: false
 
 <section id="why">
   <h2>What Changes</h2>
-  <h3>More sets through the queue, without adding headcount</h3>
+  <h3>A second check that doesn't get tired, rushed, or distracted</h3>
   <ul class="plain">
-    <li><strong>The first pass starts from a draft, not a blank page.</strong> Review time shifts toward judgment calls instead of manual code lookup.</li>
+    <li><strong>It runs the exhaustive cross-checks a single read is bad at sustaining.</strong> What gets caught stops depending on which sheet someone was on when attention started to drift.</li>
     <li><strong>Nothing gets skipped because someone got busy.</strong> The same baseline check runs every time, on every set.</li>
     <li><strong>Every flag comes with a citation.</strong> If a client or inspector asks "where does it say that," the answer is already attached.</li>
     <li><strong>It grows with the jurisdictions you actually review.</strong> No attempt to build a nationwide code database, just the disciplines and municipalities FBE works in.</li>
